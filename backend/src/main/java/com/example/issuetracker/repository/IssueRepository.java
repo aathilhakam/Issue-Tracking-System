@@ -9,6 +9,7 @@ import java.util.Optional;
 
 @Repository
 public interface IssueRepository extends MongoRepository<Issue, String> {
+    List<Issue> findAllByOrderByCreatedAtDesc();
     List<Issue> findAllByCreatedByOrderByCreatedAtDesc(String createdBy);
     Optional<Issue> findByIdAndCreatedBy(String id, String createdBy);
 }

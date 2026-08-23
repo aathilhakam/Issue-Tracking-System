@@ -1,7 +1,9 @@
 import axios from 'axios';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 
-const api = axios.create({ baseURL: 'http://localhost:8080/api' });
+const api = axios.create({
+  baseURL: process.env.REACT_APP_API_URL || 'http://localhost:8080/api'
+});
 const ASSIGNEES_BY_TYPE = {
   'Bug / Defect': 'Software Developer / QA Engineer',
   'Feature Request': 'Software Developer / Development Team',

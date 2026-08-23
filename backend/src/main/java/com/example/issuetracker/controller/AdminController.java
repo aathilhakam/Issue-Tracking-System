@@ -41,7 +41,7 @@ public class AdminController {
     @GetMapping("/issues")
     public List<Issue> getAllIssues(@RequestHeader("X-User-Id") String userId) {
         requireAdmin(userId);
-        List<Issue> allIssues = issues.findAll();
+        List<Issue> allIssues = issues.findAllByOrderByCreatedAtDesc();
         Map<String, User> creators = users.findAllById(allIssues.stream()
                         .map(Issue::getCreatedBy).filter(id -> id != null && !id.isBlank()).toList())
                 .stream().collect(Collectors.toMap(User::getId, Function.identity()));
