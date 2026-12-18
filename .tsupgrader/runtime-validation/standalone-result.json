@@ -1,0 +1,163 @@
+{
+  "planHash": "ad594f584e04787c9921f64ed55fa0f2172256664b442b548e4bf150487256bc",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-18T20:18:18.8414130Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 6314,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\n\u003E build\n\u003E npm --prefix frontend run build\n\n\n\u003E issue-tracker-frontend@0.1.0 build\n\u003E react-scripts build\n\nCreating an optimized production build...\nCompiled successfully.\n\nFile sizes after gzip:\n\n  68.08 kB  build/static/js/main.46987a45.js\n  2.61 kB   build/static/css/main.01eb03c7.css\n\nThe project was built assuming it is hosted at /.\nYou can control this with the homepage field in your package.json.\n\nThe build folder is ready to be deployed.\nYou may serve it with a static server:\n\n  npm install -g serve\n  serve -s build\n\nFind out more about deployment here:\n\n  https://cra.link/deployment\n\n",
+        "durationMs": 3136
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\n\u003E issue-tracker-frontend@0.1.0 test\n\u003E react-scripts test --env=jsdom --watchAll=false --passWithNoTests\n\nNo tests found, exiting with code 0\n",
+        "durationMs": 468,
+        "testResults": {
+          "testFramework": "unknown",
+          "runnerDetectedFrom": "none",
+          "testsTotal": 0,
+          "testsPassed": 0,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": true
+        }
+      },
+      {
+        "name": "dev-server-serves-home",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\n\u003Chtml lang=\u0022en\u0022\u003E\n  \u003Chead\u003E\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022 /\u003E\n    \u003Ctitle\u003EIssue Tracker\u003C/title\u003E\n  \u003Cscript defer src=\u0022/static/js/bundle.js\u0022\u003E\u003C/script\u003E\u003C/head\u003E\n  \u003Cbody\u003E\n    \u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\n  \u003C/body\u003E\n\u003C/html\u003E\n\n--- server output ---\n(node:66355) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: \u0027onAfterSetupMiddleware\u0027 option is deprecated. Please use the \u0027setupMiddlewares\u0027 option.\n(Use \u0060node --trace-deprecation ...\u0060 to show where the warning was created)\n(node:66355) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: \u0027onBeforeSetupMiddleware\u0027 option is deprecated. Please use the \u0027setupMiddlewares\u0027 option.\nStarting the development server...\n\nCompiled successfully!\n\nYou can now view issue-tracker-frontend in the browser.\n\n  Local:            http://localhost:3001\n  On Your Network:  http://192.168.8.111:3001\n\nNote that the development build is not optimized.\nTo create a production build, use npm run build.\n\nwebpack compiled successfully\n",
+        "durationMs": 2020
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "/Users/aathilhakam/.nvm/versions/node/v22.23.5/bin/npm",
+        "args": [
+          "ci"
+        ],
+        "cwd": "/Users/aathilhakam/Desktop/untitled folder/Issue-Tracking-System/frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/aathilhakam/.nvm/versions/node/v22.23.5/bin/node",
+        "nodeVersion": "v22.23.5",
+        "packageManager": "npm",
+        "packageManagerExecutable": "/Users/aathilhakam/.nvm/versions/node/v22.23.5/bin/npm",
+        "packageManagerVersion": "10.9.9",
+        "cleanup": {
+          "RootProcessId": 66145,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "production-build",
+        "resolvedExecutable": "/Users/aathilhakam/.nvm/versions/node/v22.23.5/bin/npm",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "/Users/aathilhakam/Desktop/untitled folder/Issue-Tracking-System",
+        "env": {
+          "CI": "true"
+        },
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/aathilhakam/.nvm/versions/node/v22.23.5/bin/node",
+        "nodeVersion": "v22.23.5",
+        "packageManager": "npm",
+        "packageManagerExecutable": "/Users/aathilhakam/.nvm/versions/node/v22.23.5/bin/npm",
+        "packageManagerVersion": "10.9.9",
+        "cleanup": {
+          "RootProcessId": 66205,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "/Users/aathilhakam/.nvm/versions/node/v22.23.5/bin/npm",
+        "args": [
+          "test",
+          "--",
+          "--watchAll=false",
+          "--passWithNoTests"
+        ],
+        "cwd": "/Users/aathilhakam/Desktop/untitled folder/Issue-Tracking-System/frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": "/Users/aathilhakam/.nvm/versions/node/v22.23.5/bin/node",
+        "nodeVersion": "v22.23.5",
+        "packageManager": "npm",
+        "packageManagerExecutable": "/Users/aathilhakam/.nvm/versions/node/v22.23.5/bin/npm",
+        "packageManagerVersion": "10.9.9",
+        "cleanup": {
+          "RootProcessId": 66270,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "dev-server-serves-home",
+        "resolvedExecutable": "/Users/aathilhakam/.nvm/versions/node/v22.23.5/bin/node",
+        "args": [
+          "node_modules/react-scripts/scripts/start.js"
+        ],
+        "cwd": "/Users/aathilhakam/Desktop/untitled folder/Issue-Tracking-System/frontend",
+        "env": {
+          "PORT": "3001",
+          "BROWSER": "none"
+        },
+        "prependPath": [],
+        "platform": "darwin",
+        "nodeExecutable": null,
+        "nodeVersion": null,
+        "packageManager": null,
+        "packageManagerExecutable": null,
+        "packageManagerVersion": null,
+        "cleanup": {
+          "RootProcessId": 66355,
+          "Completed": true,
+          "ProcessesObserved": 1,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
