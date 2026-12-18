@@ -54,6 +54,9 @@ Additional administrators can use **Register admin** on the login page. The deve
    npm start
    ```
 
+### Vercel
+For a frontend deployment, set Vercel's **Root Directory** to `frontend/`. The frontend's `vercel.json` installs from its lockfile, builds with `npm run build`, and serves the `build/` output. Set `REACT_APP_API_URL` in Vercel to the deployed backend API URL.
+
 ## Notes
 
 - Backend API: `http://localhost:8080/api/issues`
